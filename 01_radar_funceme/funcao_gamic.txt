@@ -1,0 +1,4 @@
+
+Jogar o arquivo gamic_hdf5.py no seguinte diretório do windows:
+
+C:\Users\Fapepe\anaconda3\envs\pesquisa\lib\python\site-packages/pyart
